@@ -77,7 +77,7 @@ function Dashboard() {
 
     const loadUser = async () => {
       try {
-        const response = await fetch("https://career-ai-z87n.onrender.com/api/profile", {
+        const response = await fetch("https://career-ai-backend-59ww.onrender.com/api/profile", {
           headers: { Authorization: `Bearer ${token}` },
         });
 
